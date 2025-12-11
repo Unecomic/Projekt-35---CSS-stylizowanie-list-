@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>listy</title>
+
+<style>
+  
+  .kropka { list-style-type: disc; }
+  .kółko { list-style-type: circle; }
+  .kwadrat { list-style-type: square; }
+  .numeryczna { list-style-type: decimal; }
+  .rzymska { list-style-type: upper-roman; }
+  .alfabetyczna { list-style-type: lower-alpha; }
+
+  .obrazkowy{ 
+    list-style-image: url('https://tappy.pl/wp-content/uploads/2021/08/AdobeStock_258176952-Kopiowanie.jpeg'); 
+  }
+
+  .bez{
+    list-style-type: none;
+    padding-left: 0;
+  }
+
+  .skrot-wlasciwosci {
+    list-style: square inside url('https://via.placeholder.com/15');
+  }
+
+  .kolorowa-lista { color: #4c0be5; }
+  .kolorowa-lista li:nth-child(2) { color: #457b9d; }
+
+  .kolorowy li::marker { color: rgb(27, 127, 14); }
+  .kolorowy li:nth-child(2)::marker { color: rgb(218, 16, 53); }
+</style>
+</head>
+<body>
+
+<h2>1. Wszystkie typy punktorów</h2>
+<ul class="kropka"><li>kropka (disc)</li></ul>
+<ul class="kółko"><li>kółko (circle)</li></ul>
+<ul class="kwadrat"><li>kwadrat (square)</li></ul>
+<ol class="numeryczna"><li>numeryczna (decimal)</li></ol>
+<ol class="rzymska"><li>rzymska (upper-roman)</li></ol>
+<ol class="alfabetyczna"><li>alfabetyczna (lower-alpha)</li></ol>
+
+<h2>2. Punter jako obrazek</h2>
+<ul class="obrazkowy">
+  <li>Punktor zastąpiony obrazkiem</li>
+</ul>
+
+<h2>3. Usunięcie punktorów</h2>
+<ul class="bez">
+  <li>Bez punktora</li>
+  <li>Wygląda jak zwykły tekst</li>
+</ul>
+
+<h2>4. Skrócony zapis właściwości listy</h2>
+<ul class="skrot-wlasciwosci">
+  <li>Skrót: typ + pozycja + obrazek</li>
+</ul>
+
+<h2>5. Nadanie kolorów liście i punktorom</h2>
+<ul class="kolorowa-lista">
+  <li>Punktor i tekst w kolorze</li>
+  <li>Ten element ma inny kolor</li>
+</ul>
+
+<ul class="kolorowy">
+  <li> kolor </li>
+  <li> inny kolor</li>
+</ul>
+
+</body>
+</html>
